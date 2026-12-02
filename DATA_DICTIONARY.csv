@@ -1,0 +1,13 @@
+﻿file,purpose,status_and_provenance
+circular_extracted_text.csv,Extracted Arabic text in source order; preserves text for later review.,Extracted from uploaded CSV; not a structured official table.
+circular_section_index.csv,Searchable index of rows containing likely section/topic headings.,Automatically detected keywords; headings must be checked against the circular.
+universities.csv,Institution directory used to link specialities to institutions.,Schema only; records not safely recoverable from flattened one-column extraction.
+specialties.csv,One record per university speciality/program.,Schema only; table rows need verification against original circular tables.
+bac_eligibility.csv,Accepted bac streams per speciality.,Schema only; do not infer eligibility from nearby text.
+admission_conditions.csv,"Marks, weighted averages, tests and other admission conditions.",Schema only; official conditions require table-level extraction.
+orientation_rules.csv,General orientation rules and geographical/priority constraints.,Schema only; rule text should be reviewed and sourced to page.
+orientation_calendar.csv,Registration and orientation dates.,Schema only; dates require verification.
+university_capacity.csv,Available places per institution/speciality/year.,Supplementary dataset; capacity may not be present in this circular.
+historical_cutoffs.csv,Previous-year admission thresholds for analysis.,Requires previous-year official data; not assumed from current circular.
+labor_market.csv,Employment/sector demand features for recommendation.,Requires separate labour-market sources; not contained in the circular.
+student_profiles.csv,Student input table for recommendation pipeline.,Application data schema; must be populated from consenting users or synthetic test data clearly labelled.
